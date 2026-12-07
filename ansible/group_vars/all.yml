@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/anudellora/devops-ci-app"
+app_tag: "89db38faef2b22393a3aba6c9194799f1d04dec8"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
